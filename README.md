@@ -27,11 +27,11 @@ More projects, case studies and slides: **[kashishkailaskamble369.github.io](htt
 
 ### What I work with
 
-**Data & programming:** SQL · Python (pandas, scikit-learn) · R · SQLite · Java · Git
-**BI & visualization:** Tableau · Power BI · Excel · Streamlit
-**Analytics & AI:** regression · classification · model evaluation · linear programming · LLM evaluation · BERT fine-tuning
-**Business:** market sizing · competitor benchmarking · process mapping · inventory and demand planning
-
+- **Data & programming:** SQL · Python ...
+- **BI & visualization:** Tableau ...
+- **Analytics & AI:** regression ...
+- **Business:** market sizing ...
+  
 ### Experience
 
 - **Strategy Consultant**, Schneider Electric client project through Brandeis (May – Aug 2026)
