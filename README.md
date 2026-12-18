@@ -5,6 +5,7 @@
 I turn messy business data into decisions people can act on. I learned analytics by needing it: planning inventory for 700+ products on 4–5% margins at Shakti Traders, my family's business in India, then replacing paper logs on a factory floor at Endurance Technologies. At Brandeis I've tested how far AI can be trusted with real records, built a live machine-learning app, and worked as a Strategy Consultant on a Schneider Electric client project.
 
 📍 Waltham, MA · open to relocation
+
 💼 Looking for **full-time roles from August 2027** or a **Spring 2027 internship** in data analytics, business analytics and BI
 
 🌐 **[Portfolio](https://kashishkailaskamble369.github.io/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/kashishkamble369/)** · ✉️ kashishkamble2003@gmail.com · 📰 **[Featured by Brandeis](https://www.brandeis.edu/global/alumni/msba/msba-kashish.html)**
